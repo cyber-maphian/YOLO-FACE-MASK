@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 9
+names: ['0', '1', 'Coverall', 'Face Shield', 'Mask', 'face_shield', 'gloves', 'mask_weared_incorrect', 'with mask']
+
+roboflow:
+  workspace: new-workspace-pu2hj
+  project: ppe-pejr6
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/new-workspace-pu2hj/ppe-pejr6/dataset/1
